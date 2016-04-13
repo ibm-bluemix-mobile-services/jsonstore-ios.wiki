@@ -6,6 +6,7 @@ Find information to help resolve issues that you might encounter when you use th
 It is better to provide more information than to risk not providing enough information. The following list is a good starting point for the information that is required to help with JSONStore issues.
 
 * Logs, such as Xcode output on iOS 
+
 ###Try to isolate the issue###
 1. Follow these steps to isolate the issue to more accurately report a problem.
 2. Reset the simulator (iOS) and call the destroy API to start with a clean system.
